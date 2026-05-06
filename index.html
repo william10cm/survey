@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Survey Form</title>
+</head>
+<body class="main">
+    <form class="main">       
+        <h1>Survey Form</h1>
+        <div class="control-form">
+            <label type="text" for="name">Name</label>
+            <input id="name" placeholder="Enter your name">
+        </div>
+        <div class="control-form">
+            <label type="email" for="email">Email</label>
+            <input id="email" placeholder="Enter your email">
+        </div>
+        <div class="control-form">
+            <label type="text" for="Age">Age</label>
+            <input id="age" placeholder="Enter your Age">
+        </div>
+        <div class="control-form">
+            <label for="role">What best describe you?</label>
+            <select>
+                <option role="student">Student</option>
+                <option role="employee">Employee</option>
+                <option role="other">Other</option>
+            </select>
+        </div>
+        <div class="control-form">
+            <label class="recommend">Would you recommend GeekforGeeks</label>
+            <label for="recommend1">
+                <input type="radio" id="recommend1" name="recommend">Yes
+            </label>
+            <label for="recommend2">
+                <input type="radio" id="recommend2" name="recommend">No
+            </label>
+            <label for="recommend3">
+                <input type="radio" id="recommend3" name="recommend">Maybe
+            </label>
+        </div>
+        <div class="control-form">
+            <label>what languages and frameworks knowledge<smalll>(check all apply)</smalll></label>
+            <label for="inp1">
+                <input type="checkbox" name="inp1">JavaScript
+            </label>
+            <label for="inp2">
+                <input type="checkbox" name="inp2">Python
+            </label>
+            <label for="inp3">
+                <input type="checkbox" name="inp3">Java
+            </label>
+            <label for="inp4">
+                <input type="checkbox" name="inp4">React
+            </label>
+            <label for="inp5">
+                <input type="checkbox" name="inp5">Angular
+            </label>
+            <div class="control-form">
+                <label class="comment">Any comments or suggestion</label>
+                <textarea class="textarea-comment">
+                    Enter your comment here.
+                </textarea>
+            </div>     
+            <button type="submit">Submit</button>           
+        </div>       
+    </form>    
+</body>
+</html>
